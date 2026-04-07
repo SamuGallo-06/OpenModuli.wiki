@@ -8,15 +8,16 @@
 
 OpenModuli is a web application built with Python and Flask that allows you to create, distribute, and archive forms entirely on your own infrastructure—eliminating any dependency on third-party cloud services. it is designed to be self-hosted on your own server or local machine; there is no publicly hosted instance, ensuring full control over your data.
 
-Forms are defined using a custom XML format called .fxml (Form XML). Once a form is uploaded, the application serves it to end users and automatically generates a PDF upon submission.
+Forms are defined using a custom XML format called `.fxml` (Form XML). Once a form is uploaded, the application serves it to end users and automatically generates a PDF upon submission.
 
 ## Target Audience
 OpenModuli is designed for parishes, or small organizations looking for a free and straightforward system to manage subscription forms, polls, and surveys.
 
 ## Key Features
-- .fxml Format: Human-readable XML used to define fields, validation rules, and layouts. A built-in Web Editor is included for ease of use.
+- `.fxml` Format: Human-readable XML used to define fields, validation rules, and layouts. A built-in Web Editor is included for ease of use.
 - PDF Generation: Automatically creates documents from form submissions.
-- Self-Hosted: No data is shared with external cloud services. It runs on any server with Python 3 and requires no paid subscriptions.
+- Total privacy by design: Unlike Big Tech Solutions, we do not monetize, sell, or disclose your data to external services. The project is fully independent, runs on Python 3, and is completely subscription-free.
+- Script Support: Forms can integrate a Python script that executes automatically upon submission. The script has full access to the form's data for processing or integration.
 
 ## License
 
