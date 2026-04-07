@@ -1,13 +1,6 @@
 # Welcome to the OpenModuli Wiki!
 
-```   
-   ____                   __  ___          __      ___ 
-  / __ \____  ___  ____  /  |/  /___  ____/ /_  __/ (_)
- / / / / __ \/ _ \/ __ \/ /|_/ / __ \/ __  / / / / / /
-/ /_/ / /_/ /  __/ / / / /  / / /_/ / /_/ / /_/ / / /
-\____/ .___/\___/_/ /_/_/  /_/\____/\__,_/\__,_/_/_/ 
-    /_/ 
-```   
+<img width="618" height="150" alt="ascii-art-text" src="https://github.com/user-attachments/assets/b4f0f47e-97c2-4533-8c42-115a302b1712" />
 
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
