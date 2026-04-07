@@ -66,7 +66,7 @@ docker compose up -d
 ```
 OpenModuli will be available at `http://localhost:5000`.
 
-### Accessing from other devices
+## Accessing from other devices
 By default, OpenModuli is reachable from any device on the same local network at `http://<server-ip>:5000`
 If you want to expose OpenModuli over the internet, we recommend placing a reverse proxy
 (such as [Nginx](https://nginx.org) or [Caddy](https://caddyserver.com)) in front of it
